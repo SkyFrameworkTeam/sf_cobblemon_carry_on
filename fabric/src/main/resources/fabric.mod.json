@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "sf_cobblemon_carry_on",
+  "version": "${version}",
+  "name": "Cobblemon: Carry On",
+  "description": "Compatibilidad de Carry On con Cobblemon: carga tus propios Pokémon (sin duplicarlos) y bloques de Cobblemon permitidos.",
+  "authors": [
+    "SkyFramework"
+  ],
+  "license": "GPL-3.0-only",
+  "icon": "assets/sf_cobblemon_carry_on/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.skyframework.cobblemoncarryon.CobblemonCarryOnMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "cobblemon": ">=1.7.0",
+    "carryon": ">=2.2.0"
+  },
+  "mixins": [
+    "sf_cobblemon_carry_on.mixins.json"
+  ]
+}
