@@ -1,0 +1,18 @@
+{
+  "mod_id": "sf_cobblemon_carry_on",
+  "name": "Cobblemon: Carry On",
+  "package": "com.skyframework.cobblemoncarryon",
+  "main_class": "CobblemonCarryOnMod",
+  "client_class": null,
+  "description": "Compatibilidad de Carry On con Cobblemon: carga tus propios Pokémon (sin duplicarlos) y bloques de Cobblemon permitidos.",
+  "mixins": true,
+  "fabric": {
+    "libs": ["Cobblemon-fabric-1.7.3+1.21.1.jar", "carryon-fabric-1.21.1-2.2.6.13.jar"],
+    "depends": {"cobblemon": ">=1.7.0", "carryon": ">=2.2.0"}
+  },
+  "neoforge": {
+    "libs": ["Cobblemon-neoforge-1.7.3+1.21.1.jar", "carryon-neoforge-1.21.1-2.2.6.13.jar"],
+    "runtime": ["kotlinforforge-5.12.0-all.jar"],
+    "depends": [["cobblemon", "[1.7.0,)", "required"], ["carryon", "[2.2.0,)", "required"]]
+  }
+}
