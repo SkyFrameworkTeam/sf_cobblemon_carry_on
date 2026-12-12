@@ -1,0 +1,15 @@
+{
+  "sf_cobblemon_carry_on.deny.in_battle": "You can't carry Pokémon during a battle.",
+  "sf_cobblemon_carry_on.deny.busy": "This Pokémon is busy right now.",
+  "sf_cobblemon_carry_on.deny.pasture": "This Pokémon is in a pasture.",
+  "sf_cobblemon_carry_on.deny.riding": "Dismount first (or get it off its rider).",
+  "sf_cobblemon_carry_on.deny.not_yours": "You can only carry your own Pokémon.",
+  "sf_cobblemon_carry_on.deny.own_disabled": "Carrying your own Pokémon is disabled on this server.",
+  "sf_cobblemon_carry_on.deny.not_in_party": "You can only carry Pokémon from your party.",
+  "sf_cobblemon_carry_on.deny.wild_disabled": "Wild Pokémon can't be carried on this server.",
+  "sf_cobblemon_carry_on.deny.uncatchable": "This Pokémon can't be carried.",
+  "sf_cobblemon_carry_on.deny.machine_in_use": "The machine is healing, wait until it finishes.",
+  "sf_cobblemon_carry_on.deny.gone": "That Pokémon is no longer in your party.",
+  "sf_cobblemon_carry_on.deny.already_out": "That Pokémon is already out of its Poké Ball.",
+  "sf_cobblemon_carry_on.deny.returned": "Your Pokémon went back to its Poké Ball."
+}

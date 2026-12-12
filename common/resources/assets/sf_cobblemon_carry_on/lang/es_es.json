@@ -1,0 +1,15 @@
+{
+  "sf_cobblemon_carry_on.deny.in_battle": "No puedes cargar Pokémon durante un combate.",
+  "sf_cobblemon_carry_on.deny.busy": "Este Pokémon está ocupado ahora mismo.",
+  "sf_cobblemon_carry_on.deny.pasture": "Este Pokémon está en un corral.",
+  "sf_cobblemon_carry_on.deny.riding": "Primero baja del Pokémon (o bájalo a él).",
+  "sf_cobblemon_carry_on.deny.not_yours": "Solo puedes cargar tus propios Pokémon.",
+  "sf_cobblemon_carry_on.deny.own_disabled": "Cargar Pokémon propios está desactivado en este servidor.",
+  "sf_cobblemon_carry_on.deny.not_in_party": "Solo puedes cargar Pokémon de tu equipo.",
+  "sf_cobblemon_carry_on.deny.wild_disabled": "No se pueden cargar Pokémon salvajes en este servidor.",
+  "sf_cobblemon_carry_on.deny.uncatchable": "Este Pokémon no se puede cargar.",
+  "sf_cobblemon_carry_on.deny.machine_in_use": "La máquina está curando, espera a que termine.",
+  "sf_cobblemon_carry_on.deny.gone": "Ese Pokémon ya no está en tu equipo.",
+  "sf_cobblemon_carry_on.deny.already_out": "Ese Pokémon ya está fuera de su Poké Ball.",
+  "sf_cobblemon_carry_on.deny.returned": "Tu Pokémon ha vuelto a su Poké Ball."
+}
